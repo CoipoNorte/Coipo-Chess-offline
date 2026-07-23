@@ -1,4 +1,4 @@
-# ♞ Coipo Chess
+# ♞ [Coipo Chess - offline]()
 
 > **Ajedrez libre — Por amor al arte 🇨🇱**
 
